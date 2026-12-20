@@ -47,6 +47,7 @@ Crashing in a simulator costs nothing. Most pilots spend their first hours here.
 ## Free tools
 
 - [FPV Grind tools](https://www.fpvgrind.in/tools) **(ours)** - Free calculators and checkers for building and flying.
+- [ArduPilot Log Doctor](https://github.com/Prateek-elec/ardupilot-log-doctor) - Free offline health check for ArduPilot flight logs (vibration, EKF, battery, GPS, tuning) with a fix for each problem. Suits ArduCopter and ArduPlane pilots.
 
 ## Communities
 
